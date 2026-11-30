@@ -24,7 +24,7 @@ jobs:
     permissions:
       actions: read
       contents: write
-    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-release.yml@295fdb54961eb5a95ec9ed52f183cb44a16e004b # v1.1.0
+    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-release.yml@231be2507946169eeb18080c04a597be4e3fac7c # v1.2.0
     with:
       plugin-slug: a8csp-background-jobs-engine
       # Matches the plugin header's Requires PHP; below it WordPress refuses to activate the artifact.
