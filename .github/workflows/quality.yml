@@ -15,13 +15,13 @@ permissions:
 jobs:
   php-lint:
     name: PHP Lint
-    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-php-lint.yml@295fdb54961eb5a95ec9ed52f183cb44a16e004b # v1.1.0
+    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-php-lint.yml@231be2507946169eeb18080c04a597be4e3fac7c # v1.2.0
     with:
       scripts: '["lint:php:phpcs", "lint:php:phpcs:tests", "lint:php:phpstan", "changelog:validate"]'
 
   php-syntax:
     name: PHP Syntax
-    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-php-syntax-check.yml@295fdb54961eb5a95ec9ed52f183cb44a16e004b # v1.1.0
+    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-php-syntax-check.yml@231be2507946169eeb18080c04a597be4e3fac7c # v1.2.0
 
   belowfloor-syntax:
     name: Below-floor syntax (PHP ${{ matrix.php }})
@@ -37,7 +37,7 @@ jobs:
           persist-credentials: false
 
       - name: Setup PHP
-        uses: shivammathur/setup-php@f3e473d116dcccaddc5834248c87452386958240 # 2.37.2
+        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
         with:
           php-version: ${{ matrix.php }}
           coverage: none
